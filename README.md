@@ -13,7 +13,7 @@ A collection of four independent Java modules covering core OOP, collections, th
 
 </div>     
 
----
+---  
 
 ## 📑 Table of Contents
 
