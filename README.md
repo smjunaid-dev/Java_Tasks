@@ -3,7 +3,7 @@
 # ☕ Java Weekly Tasks
 
 ### Java Internship Training
-
+  
 A collection of four independent Java modules covering core OOP, collections, the Stream API, and the modern Date-Time API.
 
 ![Java](https://img.shields.io/badge/Java-8%2B-orange?logo=openjdk&logoColor=white)
